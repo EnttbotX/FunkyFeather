@@ -1,0 +1,42 @@
+main: x.Entt.FunkyFeather.FF
+version: 1.4.1
+name: FunkyFeather
+authors: [Enttbot]
+description: "A better way to keep inventory"
+api-version: "1.14"
+softdepend: [Vault, PlaceholderAPI]
+
+commands:
+  funkyfeather:
+    description: The main command of FunkyFeather.
+    aliases: [ff]
+
+permissions:
+  ff.*:
+    description: Access to all FunkyFeather permissions.
+    default: op
+    children:
+      ff.admin: true
+      ff.keep: true
+      ff.setrespawn: true
+      ff.give: true
+      ff.withoutcost: true
+      ff.updater.notify: true
+  ff.admin:
+    description: Allows reloading FunkyFeather.
+    default: op
+  ff.keep:
+    description: Allows using FunkyFeather to keep inventory.
+    default: true
+  ff.give:
+    description: Allows giving FunkyFeathers.
+    default: op
+  ff.withoutcost:
+    description: Allows giving FunkyFeathers without payment.
+    default: op
+  ff.setrespawn:
+    description: Allows setting the respawn location.
+    default: op
+  ff.updater.notify:
+    description: Receives update notifications.
+    default: op

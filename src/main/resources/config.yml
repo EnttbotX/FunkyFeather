@@ -1,0 +1,40 @@
+#    ________ ________
+#   |\  _____\\  _____\
+#   \ \  \__/\ \  \__/
+#    \ \   __\\ \   __\
+#     \ \  \_| \ \  \_|
+#      \ \__\   \ \__\
+#       \|__|    \|__|
+#         FunkyFeather
+
+# DO NOT TOUCH THIS
+config-version: 1
+# DO NOT TOUCH THIS
+
+updater:
+  enabled: true
+  advert-permission: "ff.updater.notify"
+
+Vault:
+  enabled: true
+  give-cost: 10
+  use-cost: 5
+
+Feather:
+  max-uses-per-user: 3 # use -1 to unlimited
+  Material: FEATHER
+  Name: "&2Funky Feather"
+  Lore:
+    - "&eSpecial Item"
+    - "&7Protects your inventory but"
+    - "&7gets consumed on death if"
+    - "&7in your inventory."
+
+respawn-zone:
+  enabled: true
+  world: ""
+  x: 0.0
+  y: 64.0
+  z: 0.0
+  yaw: 0.0
+  pitch: 0.0

@@ -1,0 +1,33 @@
+#    ________ ________
+#   |\  _____\\  _____\
+#   \ \  \__/\ \  \__/
+#    \ \   __\\ \   __\
+#     \ \  \_| \ \  \_|
+#      \ \__\   \ \__\
+#       \|__|    \|__|
+#         FunkyFeather
+
+# placeholders [PlaceholderAPI Support]:
+# %ff_name% = gets the name of the feather
+
+prefix: "&x&9&f&0&0&f&f&l[&x&a&6&1&2&f&f&lF&x&a&d&2&4&f&f&lu&x&b&4&3&7&f&f&ln&x&b&a&4&9&f&f&lk&x&c&1&5&b&f&f&ly &x&c&f&8&0&f&f&lF&x&d&6&9&2&f&f&le&x&d&d&a&4&f&f&la&x&e&4&b&6&f&f&lt&x&e&a&c&8&f&f&lh&x&f&1&d&b&f&f&le&x&f&8&e&d&f&f&lr&x&f&f&f&f&f&f&l] &r"
+
+Messages:
+  give: "&2&lYou receive a %ff_name% &8&l[COST 123]"
+  give-no-cost: "&2&lYou receive a %ff_name% &8&l[FREE]"
+  use:  "&2&lYour inventory has been kept! &c[Cost: -1 %ff_name%]"
+  last_feather_used: "&2You use your last %ff_name%!"
+  no_money: "&cYou don't have enough money to use/get a %ff_name%"
+  no_feathers: "&cYou don't have any %ff_name%"
+  no_permission: "&cYou don't have perms to do that"
+  set-respawn: "&2Respawn set"
+  replace-respawn: "&2New respawn point set"
+  respawn-disabled: "&cCant set spawn: &lSetSpawn disabled in config."
+  reload: "&2Config reloaded!"
+  for-players: "&cConsole cant use this command"
+  usage-give: "&c&lUSE: &f/ff give [player]"
+  no_more_uses: "&cYou dont have more feather uses!"
+  feather-received: "&aYou received a %ff_name%!"
+  economy-unavailable: "&cEconomy system is unavailable."
+  console-payment-unavailable: "&cConsole cannot make economy payments. Use -w to give for free."
+  player-not-found: "&cPlayer not found."
